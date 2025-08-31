@@ -1,0 +1,42 @@
+export const data=[
+    {
+        question: "What does JVM stand for?",
+        option1: "Java Virtual Machine",
+        option2: "Java Verified Module",
+        option3: "Java Visual Manager",
+        option4: "Joint Venture Model",
+        ans: 1,
+    },
+    {
+        question: " Which keyword is used to declare a constant in Java?",
+        option1: "const",
+        option2: "final",
+        option3: "static",
+        option4: "fixed",
+        ans: 2,  
+    },
+    {
+        question: "Which of the following is NOT a principle of Object-Oriented Programming (OOP)?",
+        option1: "Encapsulation",
+        option2: " Polymorphism",
+        option3: "Inheritance",
+        option4: "Debugging",
+        ans: 4,  
+    },
+    {
+        question: "What is the default value of a boolean variable in Java?",
+        option1: "true",
+        option2: "false",
+        option3: "0",
+        option4: "null",
+        ans: 2,  
+    },
+    {
+        question: "In Java, which keyword is used to prevent a method from being overridden by a subclass?",
+        option1: "static",
+        option2: "abstract",
+        option3: "final",
+        option4: "private",
+        ans: 3,  
+    },
+];
